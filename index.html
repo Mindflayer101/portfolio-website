@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeyanirudh J J | Full-Stack, Cloud & AI/ML</title>
+  <meta name="description" content="Portfolio of Jeyanirudh J J: full-stack developer, cloud and DevOps learner, and AI/ML builder.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="brand" href="#home">Jeyanirudh J J</a>
+  <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="links" aria-label="Main">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">What I do</a>
+    <a href="#projects">Projects</a>
+    <a href="#research">Research</a>
+    <a href="#education">Education</a>
+    <a href="#contact" class="cta-link">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="hello">Hi, I'm</p>
+      <h1>Jeyanirudh J J</h1>
+      <p class="role">Full-stack developer who ships cloud-ready apps and explainable AI.</p>
+      <p class="lead">I'm a B.Tech Computer Science student in Chennai. I build web apps, deploy them on AWS and Azure, and train machine learning models that people can actually understand and trust.</p>
+      <div class="btn-row">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+
+    <aside class="hero-card" aria-label="Highlights from my work">
+      <h2>Results from my intrusion detection research</h2>
+      <dl>
+        <div><dt>Precision</dt><dd>0.9997</dd></div>
+        <div><dt>F1 score</dt><dd>0.9654</dd></div>
+        <div><dt>False positive rate</dt><dd>0.0003</dd></div>
+        <div><dt>Faster than DeepLog</dt><dd>11x</dd></div>
+      </dl>
+      <p class="note">Measured on a 655,147-line Loghub benchmark, with no GPU needed.</p>
+    </aside>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2 class="title">About me</h2>
+    <div class="about-grid">
+      <div class="prose">
+        <p>I'm a Computer Science undergraduate at SRM IST, Vadapalani (expected 2027). I enjoy turning an idea into something that runs, from the React front end to the API behind it and the cloud it lives on.</p>
+        <p>My two biggest projects both use machine learning on real problems: spotting cyber attacks in server logs, and judging exercise form from live video. In both, I measured the results instead of guessing.</p>
+        <p>I'm a first-author of a peer-reviewed journal paper and hold AWS and Microsoft Azure cloud certifications. I'm looking for roles in full-stack development, cloud computing, or DevOps.</p>
+      </div>
+      <ul class="facts">
+        <li><strong>Based in</strong> Chennai, India</li>
+        <li><strong>Studying</strong> B.Tech in Computer Science and Engineering</li>
+        <li><strong>Looking for</strong> Full-Stack, Cloud, DevOps roles</li>
+        <li><strong>Languages</strong> English, Hindi, Tamil, Sourashtra, Marathi</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SERVICES / WHAT I DO -->
+  <section id="services" class="section alt">
+    <h2 class="title">What I do</h2>
+    <p class="sub">Four areas I can take on, with the tools I use for each.</p>
+    <div class="cards">
+      <article class="card">
+        <h3>Full-stack web development</h3>
+        <p>Responsive sites and REST APIs with a clean client-server structure.</p>
+        <p class="tags">React.js, Node.js, Express.js, Tailwind CSS, HTML5, CSS3</p>
+      </article>
+      <article class="card">
+        <h3>Cloud and DevOps</h3>
+        <p>Cloud deployment, version control, and automated pipelines that publish on every push.</p>
+        <p class="tags">AWS, Azure, Git, GitHub Actions, CI/CD, Git LFS</p>
+      </article>
+      <article class="card">
+        <h3>Applied AI and machine learning</h3>
+        <p>Models for anomaly detection and computer vision, with explanations for each result.</p>
+        <p class="tags">Python, Scikit-learn, OpenCV, MediaPipe, SHAP, Pandas, NumPy</p>
+      </article>
+      <article class="card">
+        <h3>IoT and embedded systems</h3>
+        <p>Sensor projects that send live data to the cloud.</p>
+        <p class="tags">NodeMCU (ESP8266), Arduino IDE, Blynk IoT, DHT sensors</p>
+      </article>
+    </div>
+
+    <h3 class="mini">Tech stack and skillset</h3>
+    <ul class="chips">
+      <li>Python</li><li>Java</li><li>JavaScript</li><li>C / C++</li><li>SQL</li><li>MySQL</li><li>Streamlit</li><li>FastAPI</li><li>Postman</li><li>VS Code</li><li>Figma</li><li>Canva</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2 class="title">Projects</h2>
+
+    <article class="project">
+      <div class="project-head">
+        <h3>AI-Assisted Hybrid Vulnerability Detection System</h3>
+        <p class="stack">Python, Scikit-learn, Streamlit, Drain3, SHAP</p>
+      </div>
+      <p>An intrusion detection system for security teams. It combines fixed attack rules with an Isolation Forest model, so it can catch both known attacks and new ones.</p>
+      <ul>
+        <li>Built a scoring layer that balances rule scores against anomaly scores, which cut false positives.</li>
+        <li>Added SHAP charts to the live pipeline, so analysts can see why each log line was flagged.</li>
+        <li>Parsed OpenSSH, Apache, and HDFS logs with Drain3 into feature vectors.</li>
+        <li>Reached Precision 0.9997 and F1 0.9654, running 11x faster than DeepLog.</li>
+      </ul>
+    </article>
+
+    <article class="project">
+      <div class="project-head">
+        <h3>FitScore: Real-Time Exercise Form Analysis</h3>
+        <p class="stack">Python, MediaPipe, OpenCV, Scikit-learn, FastAPI, Streamlit</p>
+      </div>
+      <p>A computer vision app that watches a workout on live video and scores your form frame by frame.</p>
+      <ul>
+        <li>Tracks 33 body landmarks in 3D with MediaPipe pose estimation.</li>
+        <li>Created the Q-Score: cosine similarity between your joint angles and an ideal pose.</li>
+        <li>Counts reps automatically, with no calibration step.</li>
+        <li>Trained a Random Forest classifier, checked with a confusion matrix and feature importance.</li>
+        <li>Offers a Streamlit app and a FastAPI backend with a custom JS/HTML frontend.</li>
+        <li>A GitHub Actions workflow moves large files to Git LFS and deploys to a Hugging Face Space on every push.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- RESEARCH & CERTIFICATIONS -->
+  <section id="research" class="section alt">
+    <h2 class="title">Research and certifications</h2>
+    <div class="two-col">
+      <article class="card wide">
+        <h3>Published paper</h3>
+        <p><strong>AI-Assisted Hybrid Vulnerability Detection System Using Log-Based Analysis</strong></p>
+        <p class="meta">International Journal of Versatile Research and Analysis (IJVRA), Vol. 4, Issue 4, April 2026. ISSN 2984-8903.</p>
+        <p>A CPU-only hybrid detector that pairs 12 deterministic rules with an Isolation Forest, using 26-dimensional feature vectors from OpenSSH and HDFS logs.</p>
+      </article>
+      <article class="card wide">
+        <h3>Certifications</h3>
+        <ul class="plain">
+          <li>Cloud Computing Engineering (Azure / AWS), NASSCOM, Apr 2026</li>
+          <li>Artificial Intelligence and Machine Learning, NASSCOM, Nov 2025</li>
+          <li>Software Development and Testing, Infosys Springboard, Feb 2026</li>
+          <li>Introduction to Natural Language Processing, upGrad, Mar 2026</li>
+          <li>Divide and Conquer, Sorting and Searching, Randomized Algorithms, Coursera, Mar 2025</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <h2 class="title">Education</h2>
+    <p class="sub">My schooling so far, from the earliest to the current stage.</p>
+    <ol class="path">
+      <li>
+        <div class="step">
+          <time>2020</time>
+          <h3>Class X (CBSE)</h3>
+          <p>SBOA School and Junior College, Chennai</p>
+        </div>
+      </li>
+      <li>
+        <div class="step">
+          <time>2022</time>
+          <h3>Class XII (CBSE)</h3>
+          <p>Velammal Vidyalaya Annexure, Chennai</p>
+        </div>
+      </li>
+      <li class="current">
+        <div class="step">
+          <time>Expected 2027</time>
+          <h3>B.Tech, Computer Science and Engineering</h3>
+          <p>SRM IST, Vadapalani, Chennai</p>
+          <span class="badge">In progress</span>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section id="community" class="section alt">
+    <h2 class="title">Community work</h2>
+    <article class="volunteer">
+      <div class="hours" aria-label="40 hours of service"><strong>40</strong><span>hours</span></div>
+      <div>
+        <h3>Volunteer, Exnora International</h3>
+        <p class="when">May to June 2025</p>
+        <p>Hands-on environmental restoration at Mogappair Boys High School: planting, landscaping, and setting up irrigation. I later extended the work to the Mogappair Taluk Office.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <h2 class="title">Let's work together</h2>
+    <p class="sub">I'm open to full-stack, cloud, and DevOps roles. Email is the fastest way to reach me.</p>
+    <div class="btn-row center">
+      <a class="btn primary" href="mailto:anirudhjj.work@gmail.com">Email me</a>
+      <a class="btn ghost" href="tel:+919566006769">Call +91 95660 06769</a>
+    </div>
+    <p class="loc">Chennai, India</p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year">2026</span> Jeyanirudh J J</p>
+  <a href="#top">Back to top</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
